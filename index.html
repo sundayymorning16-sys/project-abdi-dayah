@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abdi & Nur — Our Little Universe</title>
+<meta name="description" content="A little universe made of our memories, letters, and love.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<div class="grain"></div>
+<header class="topbar"><a class="brand" href="#home">A <span>&</span> N</a><nav><a href="#story">Our Story</a><a href="#timeline">Timeline</a><a href="#memories">Memories</a><a href="#letters">Letters</a><a href="#bucket">Bucket List</a></nav><button id="musicToggle" class="music-pill" aria-label="Putar musik">♫ <span id="musicLabel">Play our song</span></button></header>
+<main>
+<section id="home" class="hero">
+  <div class="hero-orbit"></div><p class="eyebrow reveal">A LITTLE UNIVERSE OF TWO</p>
+  <h1 class="reveal">Abdi <em>&</em> Nur</h1><p class="hero-sub reveal">Two hearts, one beautiful journey.</p>
+  <div class="hero-date reveal"><span>TOGETHER SINCE</span><strong>12 · 05 · 2020</strong></div>
+  <a class="scroll-cue" href="#story">SCROLL TO OUR STORY <span>↓</span></a>
+</section>
+<section id="story" class="section story-section">
+  <div class="section-kicker reveal">01 / THE BEGINNING</div><div class="story-grid"><div><h2 class="reveal">Some stories<br>begin with <i>a spark.</i></h2><div id="storyText" class="prose reveal"><p>Di suatu malam, di bawah langit yang menjadi saksi sebuah acara api unggun, aku menemukan sosok yang begitu indah, seolah semesta sengaja menghadirkan seorang bidadari di hadapanku.</p><p>Senyumnya, wajahnya, dan segala keindahan yang terpancar darinya seketika membuat hatiku jatuh cinta pada pandangan pertama. Bahkan hujan yang turun malam itu seolah tak ingin membiarkanku hanya menjadi seorang pengagum dari kejauhan. Rintiknya terus mendesakku untuk melangkah, memberanikan diri, dan mengenalnya lebih jauh.</p><p>Tanpa kusadari, malam itu menjadi awal dari sebuah kisah yang tak pernah kubayangkan sebelumnya.</p></div></div><div class="story-photo photo-placeholder"><span>OUR FIRST CHAPTER</span><b>✧</b></div></div>
+</section>
+<section id="timeline" class="section soft"><div class="section-kicker reveal">02 / EVERY LITTLE FOREVER</div><h2 class="center-title reveal">Our <i>Timeline</i></h2><div id="timelineList" class="timeline">
+ <article class="timeline-item reveal"><div class="timeline-date">12 MAY 2020</div><div class="timeline-dot"></div><div><h3>The day it began</h3><p>Satu tanggal yang menjadi awal dari banyak cerita indah.</p></div></article>
+ <article class="timeline-item reveal"><div class="timeline-date">A DAY TO REMEMBER</div><div class="timeline-dot"></div><div><h3>More memories, more us</h3><p>Hari-hari sederhana yang perlahan menjadi kenangan istimewa.</p></div></article>
+</div></section>
+<section id="memories" class="section"><div class="section-kicker reveal">03 / MOMENTS WE KEEP</div><h2 class="center-title reveal">Our <i>Memories</i></h2><p class="section-intro reveal">Setiap album menyimpan cerita. Bukan hanya foto, tetapi potongan kecil dari perjalanan kita.</p><div id="albumGrid" class="album-grid"><button class="album-card sample-album"><div class="album-cover cover-one"><span>✧</span></div><div class="album-meta"><h3>Our First Chapter</h3><p>12 Mei 2020 · A beginning</p></div></button><button class="album-card sample-album"><div class="album-cover cover-two"><span>♡</span></div><div class="album-meta"><h3>Little Adventures</h3><p>Days worth remembering</p></div></button></div></section>
+<section id="letters" class="section letter-section soft"><div class="section-kicker reveal">04 / WORDS FROM THE HEART</div><h2 class="center-title reveal">Love <i>Letters</i></h2><article id="letterContent" class="letter reveal"><div class="letter-mark">“</div><p>Untuk kamu, yang tanpa sadar mengubah hari biasa menjadi sesuatu yang selalu ingin aku kenang.</p><p>Terima kasih sudah menjadi bagian dari perjalanan ini. Jika waktu mengizinkan, aku ingin terus mengumpulkan cerita—bersamamu, tentang kita.</p><div class="signature">With love, <span>Abdi</span></div></article></section>
+<section id="bucket" class="section"><div class="section-kicker reveal">05 / THE THINGS WE DREAM OF</div><h2 class="center-title reveal">Our <i>Bucket List</i></h2><p class="section-intro reveal">Masih banyak tempat untuk dituju dan cerita untuk dibuat.</p><ul id="bucketList" class="bucket-list"><li><span class="bucket-check">♡</span> Menyaksikan matahari terbit bersama</li><li><span class="bucket-check">♡</span> Mengunjungi tempat yang belum pernah kita datangi</li><li><span class="bucket-check">♡</span> Membuat lebih banyak kenangan sederhana</li></ul></section>
+<section class="closing"><div class="closing-star">✧</div><p class="eyebrow">AND THE STORY CONTINUES</p><h2>Still choosing<br><i>you, every day.</i></h2><p>Abdi & Nur · Since 12 May 2020</p></section>
+</main>
+<footer><span>MADE WITH LOVE, FOR OUR LITTLE UNIVERSE</span><a href="admin.html">Admin</a></footer>
+<audio id="bgMusic" loop preload="none"></audio>
+<div id="albumModal" class="modal" aria-hidden="true"><div class="modal-panel"><button class="modal-close" id="closeModal">×</button><p class="eyebrow" id="modalDate"></p><h2 id="modalTitle"></h2><p id="modalDescription" class="modal-description"></p><div id="modalMedia" class="modal-media"></div></div></div>
+<script src="app.js"></script>
+</body></html>
